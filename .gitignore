@@ -1,0 +1,38 @@
+# Python 가상환경 및 종속성 캐시 차단
+.venv/
+venv/
+ENV/
+env/
+bin/
+lib/
+include/
+pip-selfcheck.json
+
+# 파이썬 컴파일 캐시 및 런타임 소스
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit 로컬 임시 환경 설정 및 상태 데이터
+.streamlit/
+*.log
+
+# Antigravity 에이전트 전용 메타데이터 및 브레인 아카이브
+.gemini/
+.gemini_brain/
+
+# 운영체제 임시 파일 및 시스템 아티팩트
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
+
+# 데이터 파이프라인 원천 및 전처리 원본 자재
+# (원천 이미지가 240장 존재하며, 대시보드와 리포트는 가공 데이터 final_output을 바라보므로 
+#  깃허브 저장소 용량 초과 및 트래픽 부하 방지를 위해 원시 미디어 폴더는 제외합니다.)
+data/input_images/
+data/ocr/preprocessed_images/

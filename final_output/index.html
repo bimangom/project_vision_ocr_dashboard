@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>멀티모달 OCR 분석 대시보드 포털</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+KR:wght@300;400;700&display=swap');
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #F8FAFC;
+            font-family: 'Inter', 'Noto Sans KR', sans-serif;
+            color: #1E293B;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            border-bottom: 5px solid #10B981;
+            color: #FFFFFF;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+        
+        .header p {
+            color: #94A3B8;
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            font-weight: 300;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+        
+        .card {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+        }
+        
+        .card-title {
+            color: #0F172A;
+            font-size: 1.5rem;
+            font-weight: 700;
+            border-bottom: 3px solid #F1F5F9;
+            padding-bottom: 0.8rem;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+        
+        .card-title::before {
+            content: "";
+            width: 5px;
+            height: 20px;
+            background-color: #10B981;
+            display: inline-block;
+            border-radius: 3px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #0F172A;
+            color: #FFFFFF;
+            padding: 0.8rem 1.8rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            border: 1px solid #0F172A;
+        }
+        
+        .btn:hover {
+            background-color: #10B981;
+            border-color: #10B981;
+        }
+        
+        .btn-mint {
+            background-color: #10B981;
+            border-color: #10B981;
+        }
+        
+        .btn-mint:hover {
+            background-color: #059669;
+            border-color: #059669;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+        
+        th, td {
+            border: 1px solid #E2E8F0;
+            padding: 0.8rem 1rem;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #F1F5F9;
+            color: #0F172A;
+            font-weight: 600;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 3rem 0;
+            color: #64748B;
+            font-size: 0.9rem;
+            border-top: 1px solid #E2E8F0;
+            margin-top: 5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>멀티모달 OCR 분석 대시보드 포털</h1>
+        <p>Multi-modal OCR Imputation Quality & Interactive Executive Web Portal</p>
+    </div>
+
+    <div class="container">
+        
+        <div class="card">
+            <h2 class="card-title">🚀 대시보드 배포 상태 요약</h2>
+            <p>본 프로젝트는 멀티모달 비전 OCR 전처리 기술과 결측치 지능형 임퓨테이션 모델링이 수록된 인터랙티브 제어 시스템입니다.</p>
+            <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                <a href="https://share.streamlit.io/" target="_blank" class="btn btn-mint">⚡ Live 실시간 대시보드 열기</a>
+                <a href="ocr_cleaned_dataset.xlsx" class="btn" download>📥 정제 데이터셋 (Excel) 다운로드</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2 class="card-title">📁 수록 납품 산출물 스펙</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>분류 및 스펙</th>
+                        <th>파일명</th>
+                        <th>설명 및 활용 목적</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>정제 완료 데이터</strong></td>
+                        <td><code>ocr_cleaned_dataset.xlsx</code></td>
+                        <td>4대 결측 보완 정책이 장착된 최종 인계 마스터 엑셀</td>
+                    </tr>
+                    <tr>
+                        <td><strong>품질 평가 통계</strong></td>
+                        <td><code>ocr_quality_report.xlsx</code></td>
+                        <td>240행 일대일 정합 매칭 PASS-FAIL 채색 보고서</td>
+                    </tr>
+                    <tr>
+                        <td><strong>품질 요약 기서</strong></td>
+                        <td><code>ocr_quality_summary.txt</code></td>
+                        <td>문서별 CER/WER 분석 지표 및 OpenCV 복원 효과 기술</td>
+                    </tr>
+                    <tr>
+                        <td><strong>시각 품질 보증서</strong></td>
+                        <td><code>dashboard_visual_check.txt</code></td>
+                        <td>반응형 차트 및 스크롤 통제율 검수 PASS 완료서</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>© 2026 멀티모달 OCR 분석 대시보드 개발단. All Rights Reserved.</p>
+    </div>
+
+</body>
+</html>
