@@ -28,7 +28,10 @@ def main():
         # 화면 시각 검증 리포트
         ("reports/dashboard_visual_check.txt", "dashboard_visual_check.txt"),
         # 깃허브 Pages 포털 게이트웨이 페이지
-        ("index.html", "index.html")
+        ("index.html", "index.html"),
+        # 실시간 대시보드 시각 분석 결과 캡처 이미지
+        ("dashboard_preview_1.png", "dashboard_preview_1.png"),
+        ("dashboard_preview_2.png", "dashboard_preview_2.png")
     ]
     
     print("[*] 산출물 복사 이관 작업 개시:")

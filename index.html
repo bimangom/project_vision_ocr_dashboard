@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>멀티모달 OCR 분석 대시보드 포털</title>
+    <title>🔮 멀티모달 OCR 분석 대시보드 결과 포털</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+KR:wght@300;400;700&display=swap');
         
@@ -85,6 +85,7 @@
             border-radius: 8px;
             transition: all 0.2s ease;
             border: 1px solid #0F172A;
+            text-align: center;
         }
         
         .btn:hover {
@@ -102,11 +103,33 @@
             border-color: #059669;
         }
         
-        .grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
             margin-top: 1.5rem;
+        }
+        
+        .gallery-item {
+            background: #F1F5F9;
+            border-radius: 10px;
+            padding: 1rem;
+            border: 1px solid #E2E8F0;
+            text-align: center;
+        }
+        
+        .gallery-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        
+        .gallery-caption {
+            margin-top: 0.8rem;
+            font-size: 0.95rem;
+            color: #475569;
+            font-weight: 600;
         }
         
         table {
@@ -147,11 +170,23 @@
     <div class="container">
         
         <div class="card">
-            <h2 class="card-title">🚀 대시보드 배포 상태 요약</h2>
-            <p>본 프로젝트는 멀티모달 비전 OCR 전처리 기술과 결측치 지능형 임퓨테이션 모델링이 수록된 인터랙티브 제어 시스템입니다.</p>
-            <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
-                <a href="https://share.streamlit.io/" target="_blank" class="btn btn-mint">⚡ Live 실시간 대시보드 열기</a>
-                <a href="ocr_cleaned_dataset.xlsx" class="btn" download>📥 정제 데이터셋 (Excel) 다운로드</a>
+            <h2 class="card-title">🚀 대시보드 실시간 분석 결과값 (Preview)</h2>
+            <p>한글 자소 분리 및 결측 보완 통계 연산이 완치된 완성본 비전 대시보드 스냅샷 결과값입니다.</p>
+            
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="dashboard_preview_1.png" alt="대시보드 메인 레이아웃 및 4대 가로 KPI 카드 결과값">
+                    <div class="gallery-caption">📊 [메인 결과] C-Level 스타일 네이비 배색 가로 4열 KPI 카드 및 카테고리별 누적 지출 결과값</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="dashboard_preview_2.png" alt="부서별 평균 수강생 만족도 및 영수증 상호 누적 지출 결과값">
+                    <div class="gallery-caption">📈 [연산 결과] 완치된 한글('서울프린트', '업무자동화카페') 범례 및 부서별(기획팀, 인사팀) 만족도 분석 차트</div>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+                <a href="ocr_cleaned_dataset.xlsx" class="btn btn-mint" download>📥 정제 데이터셋 마스터 (Excel) 즉시 다운로드</a>
+                <a href="https://github.com/bimangom/project_vision_ocr_dashboard" target="_blank" class="btn">📂 원격 깃허브 소스 저장소 열기</a>
             </div>
         </div>
 
@@ -168,22 +203,22 @@
                 <tbody>
                     <tr>
                         <td><strong>정제 완료 데이터</strong></td>
-                        <td><code>ocr_cleaned_dataset.xlsx</code></td>
+                        <td><a href="ocr_cleaned_dataset.xlsx" download><code>ocr_cleaned_dataset.xlsx</code></a></td>
                         <td>4대 결측 보완 정책이 장착된 최종 인계 마스터 엑셀</td>
                     </tr>
                     <tr>
                         <td><strong>품질 평가 통계</strong></td>
-                        <td><code>ocr_quality_report.xlsx</code></td>
+                        <td><a href="ocr_quality_report.xlsx" download><code>ocr_quality_report.xlsx</code></a></td>
                         <td>240행 일대일 정합 매칭 PASS-FAIL 채색 보고서</td>
                     </tr>
                     <tr>
                         <td><strong>품질 요약 기서</strong></td>
-                        <td><code>ocr_quality_summary.txt</code></td>
+                        <td><a href="ocr_quality_summary.txt" target="_blank"><code>ocr_quality_summary.txt</code></a></td>
                         <td>문서별 CER/WER 분석 지표 및 OpenCV 복원 효과 기술</td>
                     </tr>
                     <tr>
                         <td><strong>시각 품질 보증서</strong></td>
-                        <td><code>dashboard_visual_check.txt</code></td>
+                        <td><a href="dashboard_visual_check.txt" target="_blank"><code>dashboard_visual_check.txt</code></a></td>
                         <td>반응형 차트 및 스크롤 통제율 검수 PASS 완료서</td>
                     </tr>
                 </tbody>
